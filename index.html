@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me | Web Developer</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS (Animate On Scroll) for Scroll Animations -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body class="bg-gray-50">
+
+  <!-- Navbar -->
+  <nav class="fixed w-full z-10 top-0 left-0 bg-gradient-to-r from-blue-500 via-purple-600 to-pink-500 p-4 shadow-lg">
+    <div class="container mx-auto flex justify-between items-center">
+      <a class="text-white text-3xl font-bold" href="#">Pumipat Kumpai</a>
+      <div>
+        <a href="#about" class="text-white hover:text-yellow-400 px-4">About</a>
+        <a href="#skills" class="text-white hover:text-yellow-400 px-4">Skills</a>
+        <a href="#contact" class="text-white hover:text-yellow-400 px-4">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="h-screen bg-cover bg-center" style="background-image: url('myPhoto.jpg');">
+    <div class="flex items-center justify-center h-full bg-black bg-opacity-60">
+      <div class="text-center text-white space-y-6">
+        <h1 class="text-6xl font-extrabold animate__animated animate__fadeInDown" data-aos="fade-down">Hi, I'm Pumipat Kumpai</h1>
+        <p class="text-xl md:text-2xl animate__animated animate__fadeInUp" data-aos="fade-up">I create beautiful, responsive websites with love and passion.</p>
+        <a href="#about" class="bg-yellow-400 text-black py-2 px-6 rounded-full font-semibold hover:bg-yellow-500 transition duration-300">Learn More</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Me Section -->
+  <section id="about" class="container py-20">
+    <div class="text-center">
+      <h2 class="text-4xl font-semibold text-blue-600 mb-6">About Me</h2>
+      <div class="flex flex-col md:flex-row items-center justify-center gap-12">
+        <div class="w-full md:w-1/2 text-lg" data-aos="fade-right">
+          <p>Hello! I'm Pumipat Kumpai, a passionate web developer who loves creating user-friendly websites. My expertise lies in web technologies such as HTML, CSS, JavaScript, and frameworks like React. I believe in clean code, elegant design, and delivering great user experiences. When I'm not coding, you can find me exploring new tech trends or playing video games!</p>
+        </div>
+        <div class="w-full md:w-1/3" data-aos="fade-left">
+          <!-- Profile Picture -->
+          <img src="./images/myPhoto.jpg" alt= Pumipat Kumpai" class="rounded-full w-60 h-60 shadow-xl transform hover:scale-105 transition duration-500" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section --> 
+  <section id="skills" class="bg-gradient-to-r from-purple-600 via-pink-600 to-blue-600 py-16 text-white">
+    <div class="container text-center">
+      <h2 class="text-4xl font-semibold mb-8">Skills</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white text-black p-6 rounded-xl shadow-lg transform hover:scale-105 transition duration-300" data-aos="zoom-in">
+          <h3 class="text-2xl font-semibold mb-4">Web Development</h3>
+          <p>I specialize in building fast, responsive websites using the latest web technologies. My focus is on delivering quality code and beautiful design.</p>
+        </div>
+        <div class="bg-white text-black p-6 rounded-xl shadow-lg transform hover:scale-105 transition duration-300" data-aos="zoom-in">
+          <h3 class="text-2xl font-semibold mb-4">UI/UX Design</h3>
+          <p>Design is not just about making things look good, it's about solving problems and creating intuitive experiences for the users.</p>
+        </div>
+        <div class="bg-white text-black p-6 rounded-xl shadow-lg transform hover:scale-105 transition duration-300" data-aos="zoom-in">
+          <h3 class="text-2xl font-semibold mb-4">SEO & Performance</h3>
+          <p>Optimizing websites for performance and search engine rankings is key. I ensure your website is fast and ranks high on search engines.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- Footer -->
+  <footer class="bg-black text-white py-6 text-center">
+    <p>&copy; 2026 Pumipat Kumpai. All rights reserved.</p>
+  </footer>
+
+  <!-- AOS (Animate On Scroll) JS -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,  // Animation duration in ms
+      easing: 'ease-in-out', // Easing function
+      once: true, // Animation will only trigger once
+    });
+  </script>
+</body>
+</html>
